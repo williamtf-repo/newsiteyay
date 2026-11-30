@@ -138,6 +138,7 @@ body {
 
   .button:hover {
     border: #f4e1cf;
+    border-style: solid;
   }
 
 }
