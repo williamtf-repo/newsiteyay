@@ -108,19 +108,20 @@ body {
     flex-direction: row;
     flex-wrap: nowrap;
     align-items: flex-start;
-    justify-content: flex-start;
+    justify-content: center;
   }
   
   .menu-column {
     opacity: 1;
     overflow: visible;
+    margin: 0px calc((var(--border-w)/2) / 2700 * 100vw *-1) 0px 0px;
   }
 
   .button {
     aspect-ratio: 405/142;
 
     background: #a5397e;
-    margin: 0px calc((var(--border-w)/2) / 2700 * 100vw *-1) 0px 0px;
+
     border-width: calc(var(--border-w) / 2700 * 100vw);
     border: #000000;
     border-style: solid;
