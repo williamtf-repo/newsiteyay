@@ -20,8 +20,16 @@ body {
   }
 
  /* Height */
-  .h-fl {
+  .h-pg {
     height: 100dvh;
+  }
+  
+  .h-fl {
+    height: 100%;
+  }
+
+  .bw-1 {
+    --border-w: 10;
   }
 
   margin: 0px;
@@ -42,7 +50,7 @@ body {
     justify-content: center;
     flex-direction: column;
 
-    gap: calc(20 / 2500 * 100vw)
+    gap: calc(20 / 2700 * 100vw)
   }
 
   .card {
@@ -75,14 +83,14 @@ body {
     flex-direction: column;
     flex-wrap: wrap;
 
-    gap: calc(20 / 2500 * 100vw);
+    gap: calc(20 / 2700 * 100vw);
   }
 
   .main {
     position: relative;
     background: #ec503b;
 
-    border-width: calc(10/2500 * 100vw);
+    border-width: calc(var(--border-w) / 2700 * 100vw);;
     border: #000000;
     border-style: solid;
     
@@ -98,17 +106,22 @@ body {
     
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: flex-start;
-    justify-content: center;
+    justify-content: flex-start;
+  }
+  
+  .menu-column {
+    opacity: 1;
+    overflow: visible;
   }
 
   .button {
     aspect-ratio: 405/142;
 
     background: #a5397e;
-    margin: 0px calc(10 / 2500 * 100vw *-1);
-    border-width: calc(10/2500 * 100vw);
+    margin: 0px calc((var(--border-w)/2) / 2700 * 100vw *-1) 0px 0px;
+    border-width: calc(var(--border-w) / 2700 * 100vw);
     border: #000000;
     border-style: solid;
   }
