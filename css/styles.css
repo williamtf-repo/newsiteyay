@@ -30,10 +30,7 @@ body {
 
   .bw-1 {
     --border-w: 10;
-    border: #000000;
-    border-style: solid;
 
-    transition: border 500ms cubic-bezier(0.075, 0.82, 0.165, 1);
   }
 
   margin: 0px;
@@ -127,17 +124,19 @@ body {
     background: #a5397e;
 
     border-width: calc(var(--border-w) / 2700 * 100vw);
+    border: #000000;
+    border-style: solid;
 
     transform: rotate(0deg);
 
-    transition: transform 500ms cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition: transform 500ms cubic-bezier(0.075, 0.82, 0.165, 1), border 500ms cubic-bezier(0.075, 0.82, 0.165, 1);
   }
 
   .button:hover {
     transform: rotate(-10deg);
   }
 
-  .button:hover .bw-1 {
+  .button:hover {
     border: #f4e1cf;
   }
 
