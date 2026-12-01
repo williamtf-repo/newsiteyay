@@ -112,8 +112,13 @@ body {
     justify-content: center;
   }
   
-  .menu-side-l {
-    width: calc(810/2500 * 100vw);
+  .menu-side {
+    width: calc(810/4500 * 100vw);
+    gap: calc(44 /4500 * 100vw);
+  }
+
+  .menu-c {
+    width: calc(2880/4500 * 100vw);
     gap: calc(44 /4500 * 100vw);
   }
 
@@ -144,6 +149,12 @@ body {
   .button:hover {
     border: #f4e1cf;
     border-style: solid;
+  }
+
+  .bt-tx {
+    font-family: "Helvetica Neue" Helvetica, 'Arial Narrow', Arial, sans-serif;
+    font-weight: 300;
+    font-size: 1.5rem; /* 24px */
   }
 
 }
