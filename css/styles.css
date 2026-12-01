@@ -112,6 +112,11 @@ body {
     justify-content: center;
   }
   
+  .menu-side-l {
+    width: calc(810/2500 * 100vw);
+    gap: calc(44 /4500 * 100vw);
+  }
+
   .menu-column {
     opacity: 1;
     overflow: visible;
