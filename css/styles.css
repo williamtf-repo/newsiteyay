@@ -10,8 +10,8 @@ body {
 
   @font-face {
     font-family: 'Bowlike';
-    src: url(..font/Bowlike-Regular.wottf2),
-         url(..font/Bowlike-Regular.wottf),
+    src: url(..font/Bowlike-Regular.woff2),
+         url(..font/Bowlike-Regular.woff),
          url(..font/Bowlike-Regular.ttf),;
     font-weight: 400;
     font-style: normal;
