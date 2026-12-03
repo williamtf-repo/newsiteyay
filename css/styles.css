@@ -21,7 +21,7 @@ body {
   .f-header {
     font-family: 'Bowlike', 'Times New Roman', Times, serif;
     color: #86c4f3;
-    font-size: calc(160/4500 * 100vw);
+    font-size: calc(100/4500 * 100vw);
     display:flex;
   }
 
@@ -140,7 +140,7 @@ body {
     flex-direction: row;
     flex-wrap: nowrap;
     align-items: flex-start;
-    justify-content: center;
+    justify-content: space-between;
   }
   
   .menu-side {
@@ -157,6 +157,7 @@ body {
   }
 
   .m-header {
+    display:flex;
     --p-amnt: calc(20/4500 *100vw);
     padding: var(--p-amnt) var(--p-amnt) 0 var(--p-amnt);
   }
