@@ -25,6 +25,14 @@ body {
     display:flex;
   }
 
+  p {
+     font-family: "Helvetica Neue", Helvetica, 'Arial Narrow', Arial, sans-serif;
+    color: #f2e7df;
+    font-weight: 300;
+    font-size: calc(100/4500 * 100vw); /* 28pt */
+    line-height: 95%;
+  }
+
       /* Z-INDEX */
       .z-40 {
         z-index: 40;
@@ -145,7 +153,12 @@ body {
   .menu-column {
     opacity: 1;
     overflow: visible;
-    margin: 0px calc((var(--border-w)/ 2) / 2700 * 100vw *-1) 0px 0px;
+    /*margin: 0px calc((var(--border-w)/ 2) / 2700 * 100vw *-1) 0px 0px;*/
+  }
+
+  .m-header {
+    --p-amnt: calc(20/4500 *100vw);
+    padding: var(--p-amnt) var(--p-amnt) 0 var(--p-amnt);
   }
 
   .button {
@@ -178,10 +191,6 @@ body {
 
   .bt-tx {
     padding-left: calc(100% - 95%);
-    font-family: "Helvetica Neue", Helvetica, 'Arial Narrow', Arial, sans-serif;
-    color: #f2e7df;
-    font-weight: 300;
-    font-size: calc(100/4500 * 100vw); /* 28pt */
   }
 
 }
