@@ -5,6 +5,20 @@ html {
 }
 body {
 
+  p {
+     font-family: "Helvetica Neue", Helvetica, 'Arial Narrow', Arial, sans-serif;
+    color: #f2e7df;
+    font-weight: 300;
+    font-size: calc(100/4500 * 100vw); /* 28pt */
+    line-height: 95%;
+  }
+
+  h1 {
+    margin: 0;
+    padding: 0;
+    line-height:90%;
+  }
+
   margin: 0px;
   background-color: #f4e1cf;
 
@@ -16,21 +30,6 @@ body {
     font-weight: 400;
     font-style: normal;
     font-display: swap;
-  }
-
-  .f-header {
-    font-family: 'Bowlike', 'Times New Roman', Times, serif;
-    color: #86c4f3;
-    font-size: calc(100/4500 * 100vw);
-    display:flex;
-  }
-
-  p {
-     font-family: "Helvetica Neue", Helvetica, 'Arial Narrow', Arial, sans-serif;
-    color: #f2e7df;
-    font-weight: 300;
-    font-size: calc(100/4500 * 100vw); /* 28pt */
-    line-height: 95%;
   }
 
       /* Z-INDEX */
@@ -132,6 +131,13 @@ body {
     justify-content: center;
   }
 
+  .f-header {
+    font-family: 'Bowlike', 'Times New Roman', Times, serif;
+    color: #86c4f3;
+    font-size: calc(100/4500 * 100vw);
+    display:flex;
+  }
+
   .menu {
     position: relative;
     background: rgba(255, 255, 255, 0);
@@ -158,7 +164,7 @@ body {
 
   .m-header {
     display:flex;
-    --p-amnt: calc(20/4500 *100vw);
+    --p-amnt: calc(20/4500 * 100vw);
     padding: var(--p-amnt) var(--p-amnt) 0 var(--p-amnt);
   }
 
@@ -192,6 +198,12 @@ body {
 
   .bt-tx {
     padding-left: calc(100% - 95%);
+
+    font-family: "Helvetica Neue", Helvetica, 'Arial Narrow', Arial, sans-serif;
+    color: #f2e7df;
+    font-weight: 300;
+    font-size: calc(100/4500 * 100vw); /* 28pt */
+    line-height: 95%;
   }
 
 }
