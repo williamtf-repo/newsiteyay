@@ -8,6 +8,16 @@ body {
   margin: 0px;
   background-color: #f4e1cf;
 
+  @font-face {
+    font-family: 'Bowlike';
+    src: url(..font/Bowlike-Regular.wottf2),
+         url(..font/Bowlike-Regular.wottf),
+         url(..font/Bowlike-Regular.ttf),;
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
       /* Z-INDEX */
       .z-40 {
         z-index: 40;
