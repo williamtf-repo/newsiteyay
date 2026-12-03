@@ -18,6 +18,13 @@ body {
     font-display: swap;
   }
 
+  .f-header {
+    font-family: 'Bowlike', 'Times New Roman', Times, serif;
+    color: #86c4f3;
+    font-size: calc(160/4500 * 100vw);
+    display:flex;
+  }
+
       /* Z-INDEX */
       .z-40 {
         z-index: 40;
