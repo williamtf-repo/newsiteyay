@@ -6,7 +6,7 @@ const btn = document.querySelector(".bar-button");
 btn.addEventListener("mousemove", (e) => {
   const rct = btn.getBoundingClientRect();
 
-// anchor point
+// anchor point Bro hello
   const x = e.clientX - rct.left - rct.width / 2;
   const y = e.clientY - rct.top - rct.height / 2;
 
