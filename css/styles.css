@@ -195,22 +195,20 @@ body {
     align-items: center;
     justify-content: flex-start;
 
-
-    transform: scale(1.00);
-    transform: translate(var(--btx, 0px), var(--bty, 0px));
+    transform: scale(1) translate(var(--btx, 0px), var(--bty, 0px));
 
     transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1);
   }
 
-  .button:hover {
-    transform: scale(1.05);
+  .bar-button:hover {
+    transform: scale(1.25);
 
     border: #f4e1cf;
     border-style: solid;
   }
 
-  .button:hover .bt-tx {
-    transform: scale(0.95);
+  .bar-button:hover .bt-tx {
+    transform: scale(0.75);
   }
 
   .bt-tx {

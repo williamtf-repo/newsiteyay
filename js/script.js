@@ -1,20 +1,23 @@
 /* 
     Add Js Here blud
 */
-const btn = document.querySelector(".bar-button");
+const btn = document.querySelectorAll(".bar-button");
 
-btn.addEventListener("mousemove", (e) => {
-  const rct = btn.getBoundingClientRect();
+btn.forEach((btn) => { 
 
-// anchor point Bro hello
-  const x = e.clientX - rct.left - rct.width / 2;
-  const y = e.clientY - rct.top - rct.height / 2;
+    btn.addEventListener("mousemove", (e) => {
+    const rct = btn.getBoundingClientRect();
 
-  btn.style.setProperty("--btx", `${x * 0.3}px`);
-  btn.style.setProperty("--bty", `${y * 0.3}px`);
-});
+    // anchor point Bro hello
+        const x = e.clientX - rct.left - rct.width / 2;
+        const y = e.clientY - rct.top - rct.height / 2;
 
-btn.addEventListener("mouseleave", () => {
-  btn.style.setProperty("--btx", "0px");
-  btn.style.setProperty("--bty", "0px");
-});
+        btn.style.setProperty("--btx", `${x * 0.3}px`);
+        btn.style.setProperty("--bty", `${y * 0.3}px`);
+    });
+
+    btn.addEventListener("mouseleave", () => {
+        btn.style.setProperty("--btx", "0px");
+        btn.style.setProperty("--bty", "0px");
+    });
+})
