@@ -185,8 +185,6 @@ body {
   .bar-button {
     aspect-ratio: 405/142;
 
-    background: #a5397e;
-
     border-width: calc(var(--border-w) / 2700 * 100vw);
     border: #000000;
     border-style: solid;
@@ -219,6 +217,22 @@ body {
     font-weight: 300;
     font-size: calc(100/4500 * 100vw); /* 28pt */
     line-height: 95%;
+  }
+
+  #rs {
+    background: #a5397e;
+  }
+
+  #vc {
+    background: #5e7cde;
+  }
+
+  #web {
+    background: #dece65;
+  }
+
+  #fin {
+    background: #5ccb86;
   }
 
 }
