@@ -6,17 +6,27 @@ html {
 body {
 
   p {
-     font-family: "Helvetica Neue", Helvetica, 'Arial Narrow', Arial, sans-serif;
+    font-family: 'Helvetica Neue', Helvetica, 'Arial Narrow', Arial, sans-serif;
     color: #f2e7df;
     font-weight: 300;
-    font-size: calc(100/4500 * 100vw); /* 28pt */
+    font-size: calc(58/4500 * 100vw); /* 14 */
     line-height: 95%;
   }
 
   h1 {
     margin: 0;
     padding: 0;
-    line-height:90%;
+  }
+
+  h2 {
+    margin: 0;
+    padding: 0;
+
+    font-family: 'Helvetica Neue', Helvetica, 'Arial Narrow', Arial, sans-serif;
+    color: #f2e7df;
+    font-weight: 300;
+    font-size: calc(100 /4500 * 100vw); /* 28pt  */
+    line-height: 95%;
   }
 
   margin: 0px;
@@ -24,9 +34,9 @@ body {
 
   @font-face {
     font-family: 'Bowlike';
-    src: url(..fonts/Bowlike-Regular.woff2),
-         url(..fonts/Bowlike-Regular.woff),
-         url(..fonts/Bowlike-Regular.ttf),;
+    src: url(..fonts/Bowlike-Regular.woff2) format("woff2"),
+         url(..fonts/Bowlike-Regular.woff) format("woff"),
+         url(..fonts/Bowlike-Regular.ttf) format("ttf");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -131,6 +141,10 @@ body {
     justify-content: center;
   }
 
+  .main-l {
+    padding-left: calc(67/4500 * 100vw);
+  }
+
   .f-header {
     font-family: 'Bowlike', 'Times New Roman', Times, serif;
     color: #86c4f3;
@@ -165,10 +179,10 @@ body {
   .m-header {
     display:flex;
     --p-amnt: calc(20/4500 * 100vw);
-    padding: var(--p-amnt) var(--p-amnt) 0 var(--p-amnt);
+    padding: var(--p-amnt) var(--p-amnt) 0 0;
   }
 
-  .button {
+  .bar-button {
     aspect-ratio: 405/142;
 
     background: #a5397e;
@@ -182,18 +196,21 @@ body {
     justify-content: flex-start;
 
 
-    transform: rotate(0deg);
+    transform: scale(1.00);
+    transform: translate(var(--btx, 0px), var(--bty, 0px));
+
+    transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1);
   }
 
   .button:hover {
-    transform: rotate(-10deg);
+    transform: scale(1.05);
 
     border: #f4e1cf;
     border-style: solid;
   }
 
   .button:hover .bt-tx {
-    transform: rotate(10deg);
+    transform: scale(0.95);
   }
 
   .bt-tx {
