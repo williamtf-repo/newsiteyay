@@ -199,7 +199,7 @@ body {
   }
 
   .bar-button:hover {
-    transform: scale(1.25);
+    transform: scale(1.25) translate(var(--btx, 0px), var(--bty, 0px));
 
     border: #f4e1cf;
     border-style: solid;
