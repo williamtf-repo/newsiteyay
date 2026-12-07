@@ -10,10 +10,10 @@ let mouseY = 0;
 let cursorX = 0;
 let cursorY = 0;
 
-window.addEventListener("mousemove"), (e) => {
+window.addEventListener("mousemove", (e) => {
     mousex = e.clientX;
     mousey = e.clientY;
-}
+});
 
 function cursorAnim() {
     cursorX += (mouseX - cursorX) * 0.25;
