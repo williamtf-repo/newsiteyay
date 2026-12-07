@@ -19,7 +19,7 @@ function cursorAnim() {
     cursorX += (mouseX - cursorX) * 0.25;
     cursorY += (mouseX - cursorX) * 0.25;
 
-    cursor.style.transform = 'translate3d(${cursorX}px, ${cursorY}px, 0)';
+    cursor.style.transform = `translate3d(${cursorX}px, ${cursorY}px, 0)`;
 
     requestAnimationFrame(cursorAnim)
 }
