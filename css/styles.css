@@ -223,6 +223,8 @@ body {
   }
 
   .bar-button {
+    position: relative;
+    z-index: 20;
     aspect-ratio: 405/142;
 
     border-width: calc(var(--border-w) / 2700 * 100vw);
@@ -243,6 +245,7 @@ body {
 
     border: #f4e1cf;
     border-style: solid;
+    z-index: 40;
   }
 
   .bar-button:hover .bt-tx {

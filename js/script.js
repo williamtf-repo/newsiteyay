@@ -38,12 +38,10 @@ btn.forEach((btn) => {
 
         btn.style.setProperty("--btx", `${x * 0.3}px`);
         btn.style.setProperty("--bty", `${y * 0.3}px`);
-        btn.classList.toggle("z-40");
     });
 
     btn.addEventListener("mouseleave", () => {
         btn.style.setProperty("--btx", "0px");
         btn.style.setProperty("--bty", "0px");
-        btn.classList.toggle("z-40");
     });
 })
