@@ -11,8 +11,8 @@ let cursorX = 0;
 let cursorY = 0;
 
 window.addEventListener("mousemove", (e) => {
-    mousex = e.clientX;
-    mousey = e.clientY;
+    mouseX = e.clientX;
+    mouseY = e.clientY;
 });
 
 function cursorAnim() {
