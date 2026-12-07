@@ -113,8 +113,8 @@ body {
 
       .p-m {
         --p-amnt: calc(20/4500 * 100vw);
-        padding-left: --p-amnt;
-        padding-right: --p-amnt;
+        padding-left: var(--p-amnt);
+        padding-right: var(--p-amnt);
       }
 
   .scrolling {
