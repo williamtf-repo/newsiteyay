@@ -12,14 +12,14 @@ body {
 
       z-index: 167;
 
-      width: 10px;
-      height: 10px;
-      margin: -5px 0 0 -5px;
-      border-radius: 50%;
+      width: 15px;
+      height: 15px;
+      margin: -7.5px 0 0 -7.5px;
     
       mix-blend-mode: difference;
-      color: #ffffff;
-      border-color: #919191;
+      background-color: #ffffff;
+      border-radius: 50%;
+      border-color: #c6c6c6;
       border-style: solid;
       border-width: 2px;
       opacity: 1;
@@ -28,7 +28,7 @@ body {
       top: 0;
 
       transform: translate3d(0, 0, 0);
-      transition: width .25s, height .25s, margin .25s, 
+      transition: width .25s, height .25s, margin .25s, border-radius 0.2s cubic-bezier(0.25, 1, 0.5, 1); 
     }
   }
 
@@ -250,6 +250,10 @@ body {
 
   .bar-button:hover .bt-tx {
     transform: scale(0.75);
+  }
+
+   .bar-button:hover .cursor {
+    border-radius: 0%;
   }
 
   .bt-tx {
