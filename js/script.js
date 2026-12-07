@@ -17,7 +17,7 @@ window.addEventListener("mousemove", (e) => {
 
 function cursorAnim() {
     cursorX += (mouseX - cursorX) * 0.25;
-    cursorY += (mouseX - cursorX) * 0.25;
+    cursorY += (mouseX - cursorY) * 0.25;
 
     cursor.style.transform = `translate3d(${cursorX}px, ${cursorY}px, 0)`;
 
