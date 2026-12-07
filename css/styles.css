@@ -5,6 +5,40 @@ html {
 }
 body {
 
+  @media (hover: hover) and (pointer: fine) {
+    .cursor {
+      pointer-events: none;
+      position: fixed;
+
+      z-index: 167;
+
+      width: 10px;
+      height: 10px;
+      margin: -5px 0 0 -5px;
+      border-radius: 50%;
+    
+      mix-blend-mode: difference;
+      color: #ffffff;
+      border-color: #919191;
+      border-style: solid;
+      border-width: 2px;
+      opacity: 0;
+
+      left: 0;
+      top: 0;
+
+      transform: translate3d(0, 0, 0);
+      transition: width .25s, height .25s, margin .25s, 
+    }
+  }
+
+
+  @media (hover: none) or (pointer: coarse) {
+  .cursor {
+    display: none,
+  }
+  }
+
   p {
     font-family: 'Helvetica Neue', Helvetica, 'Arial Narrow', Arial, sans-serif;
     color: #f2e7df;
@@ -75,6 +109,12 @@ body {
 
       .bw-1 {
         --border-w: 10;
+      }
+
+      .p-m {
+        --p-amnt: calc(20/4500 * 100vw);
+        padding-left: --p-amnt;
+        padding-right: --p-amnt;
       }
 
   .scrolling {
