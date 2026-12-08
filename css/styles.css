@@ -68,12 +68,11 @@ body {
 
   @font-face {
     font-family: 'Bowlike';
-    src: url(fonts/Bowlike-Regular.woff2) format("woff2"),
-         url(fonts/Bowlike-Regular.woff) format("woff"),
-         url(fonts/Bowlike-Regular.ttf) format("ttf");
+    src: url('fonts/Bowlike-Regular.woff2') format('woff2'),
+         url('fonts/Bowlike-Regular.woff') format('woff'),
+         url('fonts/Bowlike-Regular.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
-    font-display: swap;
   }
 
       /* Z-INDEX */
