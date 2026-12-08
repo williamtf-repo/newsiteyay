@@ -111,7 +111,7 @@ body {
       }
 
       .p-m {
-        --p-amnt: calc(20/4500 * 100vw);
+        --p-amnt: calc(75/4500 * 100vw);
         padding-left: var(--p-amnt);
         padding-right: var(--p-amnt);
       }
@@ -251,7 +251,7 @@ body {
     transform: scale(0.75);
   }
 
-   .bar-button:hover .cursor {
+  .bar-button:hover .cursor {
     border-radius: 0%;
   }
 
