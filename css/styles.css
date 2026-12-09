@@ -43,6 +43,10 @@ body {
   }
   }
 
+
+  a {
+    color: rgba(255,255,255, 0)
+  }
   p {
     font-family: 'Helvetica Neue', Helvetica, 'Arial Narrow', Arial, sans-serif;
     color: #f2e7df;
@@ -182,6 +186,7 @@ body {
     flex-wrap: wrap;
     align-items: flex-start;
     justify-content: center;
+    transition: width 0.25s;
   }
 
   .main-rstr {
