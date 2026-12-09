@@ -9,6 +9,11 @@ body {
   navigation: auto;
   }
 
+  ::view-transition {
+  pointer-events: none;
+  }
+
+
   @media (hover: hover) and (pointer: fine) {
     .cursor {
       pointer-events: none;
