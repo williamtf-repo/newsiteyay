@@ -50,8 +50,14 @@ body {
 
 
   a {
-    color: rgba(255,255,255, 0)
+    color: rgba(255,255,255, 0);
+    text-decoration: none;
   }
+  a:-webkit-any-link {
+    color: rgba(255,255,255, 0);
+    text-decoration: none;
+  }
+
   p {
     font-family: 'Helvetica Neue', Helvetica, 'Arial Narrow', Arial, sans-serif;
     color: #f2e7df;
@@ -125,8 +131,7 @@ body {
 
       .p-m {
         --p-amnt: calc(75/4500 * 100vw);
-        padding-left: var(--p-amnt);
-        padding-right: var(--p-amnt);
+        padding: var(--p-amnt);
       }
 
   .scrolling {
