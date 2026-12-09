@@ -305,6 +305,7 @@ body {
     text-align: center;
     aspect-ratio: 680/142;
     padding-left: 0;
+    justify-content: center;
   }
 
   #web {
