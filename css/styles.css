@@ -233,6 +233,7 @@ body {
     gap: calc(44 /4500 * 100vw);
 
     display: flex;
+    justify-content: space-evenly;
   }
 
   .menu-column {
@@ -301,6 +302,9 @@ body {
 
   #indx {
     background: #ec503b;
+    text-align: center;
+    aspect-ratio: 680/142;
+    padding-left: 0;
   }
 
   #web {
