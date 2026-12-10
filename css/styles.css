@@ -96,6 +96,10 @@ body {
         width: 100%;
       }
 
+      .w-75 {
+        width: 75%;
+      }
+
       .w-60 {
         width: 60%;
       }
@@ -254,6 +258,36 @@ body {
   .m-header {
     display:flex;
   }
+
+  .block-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .block {
+    aspect-ratio: 950/515;
+    border-width: calc(var(--border-w) / 2700 * 100vw);
+    border: #000000;
+    border-style: solid;
+  }
+
+  #block-s1 {
+    background: #32ffc8;
+    background: -webkit-linear-gradient((-45deg, rgba(165, 57, 126,1) 0%, rgba(213, 106, 144,1) 100%));
+    background: -moz-linear-gradient((-45deg, rgba(165, 57, 126,1) 0%, rgba(213, 106, 144,1) 100%));
+    background: linear-gradient(-45deg, rgba(165, 57, 126,1) 0%, rgba(213, 106, 144,1) 100%);
+  }
+
+  #block-s2 {
+    margin-top: -20%;
+    margin-left: 25%;
+
+    background: #32ffc8;
+    background: -webkit-linear-gradient((45deg, rgba(165, 57, 126,1) 0%, rgba(213, 106, 144,1) 100%));
+    background: -moz-linear-gradient((45deg, rgba(165, 57, 126,1) 0%, rgba(213, 106, 144,1) 100%));
+    background: linear-gradient(45deg, rgba(165, 57, 126,1) 0%, rgba(213, 106, 144,1) 100%);
+  }
+
 
   .bar-button {
     position: relative;
