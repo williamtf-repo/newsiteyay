@@ -121,9 +121,29 @@ body {
         --border-w: 10;
       }
 
-      .p-m {
+      .p-a {
         --p-amnt: calc(75/4500 * 100vw);
         padding: var(--p-amnt);
+      }
+
+      .p-l {
+        --p-amnt: calc(75/4500 * 100vw);
+        padding-left: var(--p-amnt);
+      }
+
+      .p-r {
+        --p-amnt: calc(75/4500 * 100vw);
+        padding-right: var(--p-amnt);
+      }
+
+      .p-t {
+        --p-amnt: calc(75/4500 * 100vw);
+        padding-top: var(--p-amnt);
+      }
+
+      .p-b {
+        --p-amnt: calc(75/4500 * 100vw);
+        padding-bottom: var(--p-amnt);
       }
 
   .scrolling {
@@ -198,10 +218,6 @@ body {
     background: linear-gradient(0deg, rgba(165, 57, 126,1) 0%, rgba(213, 106, 144,1) 100%);
   }
 
-  .main-l {
-    padding-left: calc(67/4500 * 100vw);
-  }
-
   .f-header {
     font-family: 'Impact', 'Helvetica Neue-Bold', Arial Bold, sans-serif;
     color: #86c4f3;
@@ -237,8 +253,6 @@ body {
 
   .m-header {
     display:flex;
-    --p-amnt: calc(20/4500 * 100vw);
-    padding: var(--p-amnt) var(--p-amnt) 0 0;
   }
 
   .bar-button {
