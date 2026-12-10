@@ -82,7 +82,7 @@ body {
     src: url('fonts/Bowlike-Regular.woff2') format('woff2'),
          url('fonts/Bowlike-Regular.woff') format('woff'),
          url('fonts/Bowlike-Regular.ttf') format('truetype');
-    font-weight: 400;
+    font-weight: 200;
     font-style: normal;
   }
 
@@ -203,10 +203,11 @@ body {
   }
 
   .f-header {
-    font-family: 'Didi' ,"Bowlike-Regular", 'Times New Roman', Times, serif;
+    font-family: 'Impact', 'Helvetica Neue-Bold', Arial Bold, sans-serif;
     color: #86c4f3;
-    font-size: calc(100/4500 * 100vw);
-    display:flex;
+    font-size: calc(300/4500 * 100vw);
+    display: flex;
+    transform: scaleX(.7);
   }
 
   .menu {

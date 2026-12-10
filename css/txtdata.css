@@ -1,0 +1,20 @@
+body {
+
+    .f-header[data-char="C"] {
+        letter-spacing: calc(-75/4500 * 100vw);
+        margin-left: calc(-15/4500 * 100vw);
+    }
+    .f-header[data-char="m"] {
+      letter-spacing: calc(-60/4500*100vw);
+    }
+    .f-header[data-char="t"] {
+     letter-spacing: calc(-45/4500*100vw);
+    }
+    .f-header[data-char="c"] {
+        letter-spacing: calc(-20/4500*100vw);
+    }
+    .f-header[data-char="*"] {
+       transform: scaleX(1);
+    }
+
+}
