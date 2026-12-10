@@ -78,7 +78,7 @@ body {
   background-color: #f4e1cf;
 
   @font-face {
-    font-family: 'Bowlike';
+    font-family: 'Didi';
     src: url('fonts/Bowlike-Regular.woff2') format('woff2'),
          url('fonts/Bowlike-Regular.woff') format('woff'),
          url('fonts/Bowlike-Regular.ttf') format('truetype');
@@ -203,7 +203,7 @@ body {
   }
 
   .f-header {
-    font-family: 'Bowlike', 'Times New Roman', Times, serif;
+    font-family: 'Didi' ,"Bowlike-Regular", 'Times New Roman', Times, serif;
     color: #86c4f3;
     font-size: calc(100/4500 * 100vw);
     display:flex;
