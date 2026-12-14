@@ -307,19 +307,38 @@ body {
 
   #int-l {
     align-items: flex-start;
-    opacity: 0;
-  }
-
-  #int-l:hover:has(p) {
     opacity: 1;
+
+    background: #FFF4E9;
+    background: -webkit-linear-gradient(0deg,rgba(255, 244, 233, 1) 0%, rgba(255, 227, 197, 1) 100%);
+    background: -moz-linear-gradient(0deg,rgba(255, 244, 233, 1) 0%, rgba(255, 227, 197, 1) 100%);
+    background: linear-gradient(0deg,rgba(255, 244, 233, 1) 0%, rgba(255, 227, 197, 1) 100%);
   }
 
   #int-r {
     align-items: flex-end;
+    opacity: 1;
+
+    background: #8082D6;
+    background: -webkit-linear-gradient(90deg,rgba(128, 130, 214, 1) 0%, rgba(111, 49, 238, 1) 100%);
+    background: -moz-linear-gradient(90deg,rgba(128, 130, 214, 1) 0%, rgba(111, 49, 238, 1) 100%);
+    background: linear-gradient(90deg,rgba(128, 130, 214, 1) 0%, rgba(111, 49, 238, 1) 100%);
+  }
+
+  #int-sub-h-l {
     opacity: 0;
   }
 
-  #int-r:hover:has(p) {
+  #int-sub-h-r {
+    opacity: 0;
+  }
+
+  #int-l:hover:has(p) #int-sub-h-l {
+    opacity: 1;
+  }
+
+
+  #int-r:hover:has(p) #int-sub-h-r {
     opacity: 1;
   }
 
