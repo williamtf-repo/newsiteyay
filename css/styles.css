@@ -320,7 +320,7 @@ body {
     align-items: flex-start;
     opacity: 1;
 
-    margin: 0px calc(var(--border-w) / 2700 * 100vw *-1) 0px 0px;
+    margin: 0px round(down, (calc(var(--border-w)) / 2700 * 100vw *-1), 1px ) 0px 0px;
 
     background: #f9f4ee;
     background: -webkit-linear-gradient(0deg,rgba(255, 244, 233, 1) 0%, rgba(255, 227, 197, 1) 100%);
