@@ -330,6 +330,7 @@ body {
 
   #int-r {
     align-items: flex-end;
+    justify-content: flex-end;
     opacity: 1;
 
     background: #8082D6;
