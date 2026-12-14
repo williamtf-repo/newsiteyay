@@ -279,7 +279,7 @@ body {
   .block {
     aspect-ratio: 950/515;
     border-width: calc(var(--border-w) / 2700 * 100vw);
-    border: #000000;
+    border: #ffffff;
     border-style: solid;
   }
 
