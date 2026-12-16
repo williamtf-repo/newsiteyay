@@ -369,6 +369,11 @@ body {
     opacity: 1;
   }
 
+  .pages {
+    display: flex;
+    gap: calc(20 / 2700 * 100vw);
+  }
+
   .bar-button {
     position: relative;
     z-index: 20;

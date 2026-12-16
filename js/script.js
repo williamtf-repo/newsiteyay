@@ -25,6 +25,8 @@ function cursorAnim() {
 }
 cursorAnim();
 
+// document.addEventListener("DOMContentLoaded")
+
 const btn = document.querySelectorAll(".bar-button");
 
 btn.forEach((btn) => { 
