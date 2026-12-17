@@ -26,7 +26,7 @@
      <div class="center h-pg">
       <div class="main z-40 w-t1 bw-1" style="--base-w:2500; aspect-ratio:16/9;"> 
           <div class="w-60 h-fl p-l p-r">
-            <div id="panel-1" aria-hidden="false">
+            <div role="tabpanel" id="pan-1" aria-hidden="false">
               <h1 class="m-header">
                 <div data-char="C" class="f-header">c</div>
                 <div data-char="m" class="f-header">m</div>
@@ -46,7 +46,7 @@
 
             </div>
 
-            <div id="panel-2" aria-hidden="true" hidden style="opacity:1;">
+            <div role="tabpanel" id="pan-2" aria-hidden="true" hidden style="opacity:1;">
               <h1 class="m-header">
                 <div data-char="C" class="f-header">c</div>
                 <div data-char="m" class="f-header">m</div>
@@ -65,9 +65,9 @@
               </div>
               
             </div>
-            <div class="pages">
-                <button class="tab-switch w-t1 h-fl p-l p-r" id="panel-1" style="--base-w:90;--p-amnt: 20;">&lt;</button>
-                <button class="tab-switch w-t1 h-fl p-l p-r" id="panel-2" style="--base-w:90;--p-amnt: 20;">&gt;</button>
+            <div role="tablist" class="pages">
+                <button role="tab" aria-selected="true" aria-controls="pan-1" class="tab-switch w-t1 h-fl p-l p-r" id="panel-1" style="--base-w:90;">&lt;</button>
+                <button role="tab" aria-selected="false" aria-controls="pan-2" class="tab-switch w-t1 h-fl p-l p-r" id="panel-2" style="--base-w:90;">&gt;</button>
             </div>
           </div>
   

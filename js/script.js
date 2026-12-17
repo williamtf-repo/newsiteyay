@@ -25,7 +25,41 @@ function cursorAnim() {
 }
 cursorAnim();
 
-// document.addEventListener("DOMContentLoaded")
+document.addEventListener("DOMContentLoaded", () => {
+    const tabs = document.querySelectorAll('[role"tablist"]')
+
+    tabs.forEach((tablist) => {
+        const tabs = tablist.querySelectorAll('[role="tab"]');
+        const container = tablist.parentElement;
+        const panels = container.querySelectorAll('[role="tabpanel"]')
+
+    function activateTab(selected) {
+        tabs.forEach((t) => {
+            t.setAttribute("aria-selected", "false");
+            t.setAttribute("tabindex", "-1"); //incative tabs
+
+        });
+
+        panels.forEach((p) => {
+            p.hidden = true;
+        });
+
+        selected.setAttribute("aria-selected", "true");
+        selected.removeAttribute("tabindex");
+
+        const targetid = selected.getAttribute("aria-controls");
+        const targetp = container.querySelector(`#${targetId}`);
+        if (targetp) {
+            targetp.hidden = false;
+        } 
+    }
+
+    tabs.forEach((t) => { //out here cuz the tab in there is for selection and activatetab
+        t.addEventListener("click", () => activateTab(tab));
+    });
+
+    })
+})
 
 const btn = document.querySelectorAll(".bar-button");
 

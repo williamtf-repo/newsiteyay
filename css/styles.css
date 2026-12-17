@@ -375,16 +375,20 @@ body {
     height: calc(90 / 4500 * 100vw);
   }
 
+  [role="tabpanel"][hidden] {
+  display: none;
+  }
+
   .tab-switch {
     background-color: #f4e1cf;
     color: #ec503b;
     border-width: 0px;
-    font-size: calc(115/4500 * 100vw);
+    font-size: calc(65/4500 * 100vw);
     font-family: "Helvetica Neue", Helvetica, 'Arial Narrow', Arial, sans-serif;
   }
 
   .tab-switch:hover {
-    background-color:rgb(240, 212, 184)f ;
+    background-color:rgb(240, 212, 184) ;
   }
 
   .bar-button {
