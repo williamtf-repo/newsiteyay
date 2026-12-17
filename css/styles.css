@@ -374,6 +374,12 @@ body {
     gap: calc(20 / 2700 * 100vw);
   }
 
+  .tab-switch {
+    background-color: #f4e1cf;
+    color: #ec503b;
+    border-width: 0px;
+  }
+
   .bar-button {
     position: relative;
     z-index: 20;
