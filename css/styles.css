@@ -369,10 +369,22 @@ body {
     opacity: 1;
   }
 
-  .pages {
+  [role="tablist"] {
     display: flex;
     gap: calc(20 / 2700 * 100vw);
     height: calc(90 / 4500 * 100vw);
+  }
+
+  [role="tab"] {
+    background: rgba(255, 255, 255, 0);
+  }
+
+  [role="tab"][aria-selected="true"] {
+    background: rgba(255, 255, 255, 0);
+  }
+
+  [role="tabpanel"] {
+    background: rgba(255, 255, 255, 0);
   }
 
   [role="tabpanel"][hidden] {
